@@ -49,6 +49,17 @@ raw/
 !MakkaPakka update/handoff/*/volatility_window_audit.csv
 !MakkaPakka update/handoff/*/gdelt_pilot_plan.csv
 
+# Private coding sheets, local drafts and meeting-level deliveries
+private_admin/
+private_work/
+sample_reader.html
+*.jsonl.gz
+*.docx
+*.xls
+*.tsv
+!docs/coverage.tsv
+!docs/candidate_dates.tsv
+
 # Local TeX build products
 *.aux
 *.bbl

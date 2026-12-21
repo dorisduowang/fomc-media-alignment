@@ -4,7 +4,7 @@ The acquisition script consumes the official GDELT HTTPS shard plan, checks comp
 
 From the repository root, run `python -m pytest -q tests`. The tests use simulated HTTP and S3 for acquisition and synthetic market inputs for volatility. The [extension notebook](../MakkaPakka%20update/Jerry_GDELT_2015_2025_workflow.ipynb) also documents the S3 and EMR paths.
 
-The [handoff directory](../MakkaPakka%20update/handoff/gdelt_2015_2025_q1_v1/) records the pilot plan, aggregate coverage, volatility audit, and original full-plan checksum. The notebook can regenerate the full plan from GDELT's public index. The code hashes identify the original handoff files before public packaging, and the package inventory has local paths removed. Use the Git commit to identify the public source.
+The [handoff directory](../MakkaPakka%20update/handoff/gdelt_2015_2025_q1_v1/) records the pilot plan, aggregate coverage, volatility audit, and original full-plan checksum. The notebook uses the [pinned input plan](../data_reference/README.md). The separate rebuild_plan.py helper can refresh the public index in a new comparison directory. The code hashes identify the original handoff files before public packaging, and the package inventory has local paths removed. Use the Git commit to identify the public source.
 
 ## Local three-day pilot
 

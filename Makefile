@@ -28,3 +28,19 @@ paper: syncpaper
 
 clean:
 	rm -f results/tables/*.tex results/figures/*.png results/figures/*.pdf
+
+# Offline study commands. The legacy targets above retain their original behavior.
+.PHONY: test verify-inputs prepare-inputs discovery
+PYTHON ?= python
+
+test:
+	AWS_EC2_METADATA_DISABLED=true $(PYTHON) -m pytest -q tests
+
+verify-inputs:
+	$(PYTHON) scripts/prepare_inputs.py --verify-only
+
+prepare-inputs:
+	$(PYTHON) scripts/prepare_inputs.py
+
+discovery:
+	$(PYTHON) scripts/reproduce_discovery.py
